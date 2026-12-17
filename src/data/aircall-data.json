@@ -3,34 +3,34 @@
     {
       "name": "Walid Karimi",
       "userId": 1093878,
-      "outboundCalls": 27,
+      "outboundCalls": 26,
       "inboundCalls": 7,
-      "answeredCalls": 29,
+      "answeredCalls": 28,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 3029,
-      "avgDurationSec": 104,
+      "totalDurationSec": 2936,
+      "avgDurationSec": 105,
       "longestCallSec": 443,
       "reachabilityPct": 100,
-      "callsPerDay": 11.3,
-      "totalCalls": 34,
+      "callsPerDay": 11,
+      "totalCalls": 33,
       "firstCallDate": "2026-10-19",
       "lastCallDate": "2026-10-21"
     },
     {
       "name": "Nele Pfau",
       "userId": 1862427,
-      "outboundCalls": 185,
+      "outboundCalls": 167,
       "inboundCalls": 5,
-      "answeredCalls": 163,
+      "answeredCalls": 146,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 40332,
-      "avgDurationSec": 247,
+      "totalDurationSec": 36140,
+      "avgDurationSec": 248,
       "longestCallSec": 1774,
       "reachabilityPct": 100,
-      "callsPerDay": 63.3,
-      "totalCalls": 190,
+      "callsPerDay": 57.3,
+      "totalCalls": 172,
       "firstCallDate": "2026-10-19",
       "lastCallDate": "2026-10-21"
     },
@@ -84,9 +84,9 @@
     },
     {
       "date": "2026-10-21",
-      "dials": 41,
-      "reached": 36,
-      "calltimeSec": 11425
+      "dials": 22,
+      "reached": 18,
+      "calltimeSec": 7140
     }
   ],
   "sellerDaily": [
@@ -141,27 +141,27 @@
     {
       "seller": "Nele Pfau",
       "date": "2026-10-21",
-      "dials": 31,
-      "reached": 30,
-      "calltimeSec": 10556,
-      "outboundCalls": 31,
+      "dials": 13,
+      "reached": 13,
+      "calltimeSec": 6364,
+      "outboundCalls": 13,
       "inboundCalls": 0,
-      "answeredCalls": 30,
-      "totalDurationSec": 10556,
-      "longestCallSec": 1618
+      "answeredCalls": 13,
+      "totalDurationSec": 6364,
+      "longestCallSec": 1549
     },
     {
       "seller": "Walid Karimi",
       "date": "2026-10-21",
-      "dials": 10,
-      "reached": 6,
-      "calltimeSec": 869,
-      "outboundCalls": 10,
+      "dials": 9,
+      "reached": 5,
+      "calltimeSec": 776,
+      "outboundCalls": 9,
       "inboundCalls": 1,
-      "answeredCalls": 7,
-      "totalDurationSec": 1018,
+      "answeredCalls": 6,
+      "totalDurationSec": 925,
       "longestCallSec": 443
     }
   ],
-  "fetchedAt": "2026-12-17T03:55:05.350Z"
+  "fetchedAt": "2026-12-17T12:05:05.654Z"
 }
