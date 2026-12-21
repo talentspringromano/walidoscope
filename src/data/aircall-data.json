@@ -3,36 +3,36 @@
     {
       "name": "Walid Karimi",
       "userId": 1093878,
-      "outboundCalls": 20,
-      "inboundCalls": 13,
-      "answeredCalls": 29,
+      "outboundCalls": 18,
+      "inboundCalls": 9,
+      "answeredCalls": 23,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 5038,
-      "avgDurationSec": 174,
+      "totalDurationSec": 4569,
+      "avgDurationSec": 199,
       "longestCallSec": 1121,
       "reachabilityPct": 100,
-      "callsPerDay": 6.6,
-      "totalCalls": 33,
-      "firstCallDate": "2026-10-22",
+      "callsPerDay": 6.8,
+      "totalCalls": 27,
+      "firstCallDate": "2026-10-23",
       "lastCallDate": "2026-10-26"
     },
     {
       "name": "Nele Pfau",
       "userId": 1862427,
-      "outboundCalls": 185,
-      "inboundCalls": 8,
-      "answeredCalls": 161,
+      "outboundCalls": 288,
+      "inboundCalls": 7,
+      "answeredCalls": 248,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 40615,
-      "avgDurationSec": 252,
+      "totalDurationSec": 59335,
+      "avgDurationSec": 239,
       "longestCallSec": 1978,
       "reachabilityPct": 100,
-      "callsPerDay": 38.6,
-      "totalCalls": 193,
-      "firstCallDate": "2026-10-22",
-      "lastCallDate": "2026-10-26"
+      "callsPerDay": 49.2,
+      "totalCalls": 295,
+      "firstCallDate": "2026-10-23",
+      "lastCallDate": "2026-10-28"
     },
     {
       "name": "Bastian Wuske",
@@ -71,12 +71,6 @@
   ],
   "daily": [
     {
-      "date": "2026-10-22",
-      "dials": 40,
-      "reached": 33,
-      "calltimeSec": 6368
-    },
-    {
       "date": "2026-10-23",
       "dials": 65,
       "reached": 57,
@@ -84,36 +78,24 @@
     },
     {
       "date": "2026-10-26",
-      "dials": 100,
-      "reached": 79,
-      "calltimeSec": 15810
+      "dials": 106,
+      "reached": 84,
+      "calltimeSec": 17078
+    },
+    {
+      "date": "2026-10-27",
+      "dials": 123,
+      "reached": 106,
+      "calltimeSec": 17423
+    },
+    {
+      "date": "2026-10-28",
+      "dials": 12,
+      "reached": 8,
+      "calltimeSec": 4489
     }
   ],
   "sellerDaily": [
-    {
-      "seller": "Nele Pfau",
-      "date": "2026-10-22",
-      "dials": 38,
-      "reached": 31,
-      "calltimeSec": 6336,
-      "outboundCalls": 38,
-      "inboundCalls": 3,
-      "answeredCalls": 34,
-      "totalDurationSec": 6712,
-      "longestCallSec": 1266
-    },
-    {
-      "seller": "Walid Karimi",
-      "date": "2026-10-22",
-      "dials": 2,
-      "reached": 2,
-      "calltimeSec": 32,
-      "outboundCalls": 2,
-      "inboundCalls": 4,
-      "answeredCalls": 6,
-      "totalDurationSec": 469,
-      "longestCallSec": 201
-    },
     {
       "seller": "Nele Pfau",
       "date": "2026-10-23",
@@ -141,13 +123,13 @@
     {
       "seller": "Nele Pfau",
       "date": "2026-10-26",
-      "dials": 94,
-      "reached": 75,
-      "calltimeSec": 14430,
-      "outboundCalls": 94,
+      "dials": 100,
+      "reached": 80,
+      "calltimeSec": 15698,
+      "outboundCalls": 100,
       "inboundCalls": 2,
-      "answeredCalls": 77,
-      "totalDurationSec": 15269,
+      "answeredCalls": 82,
+      "totalDurationSec": 16537,
       "longestCallSec": 1643
     },
     {
@@ -161,7 +143,31 @@
       "answeredCalls": 10,
       "totalDurationSec": 1963,
       "longestCallSec": 1121
+    },
+    {
+      "seller": "Nele Pfau",
+      "date": "2026-10-27",
+      "dials": 123,
+      "reached": 106,
+      "calltimeSec": 17423,
+      "outboundCalls": 123,
+      "inboundCalls": 2,
+      "answeredCalls": 108,
+      "totalDurationSec": 19675,
+      "longestCallSec": 1450
+    },
+    {
+      "seller": "Nele Pfau",
+      "date": "2026-10-28",
+      "dials": 12,
+      "reached": 8,
+      "calltimeSec": 4489,
+      "outboundCalls": 12,
+      "inboundCalls": 0,
+      "answeredCalls": 8,
+      "totalDurationSec": 4489,
+      "longestCallSec": 1430
     }
   ],
-  "fetchedAt": "2026-12-21T09:54:37.076Z"
+  "fetchedAt": "2026-12-21T20:36:06.723Z"
 }
