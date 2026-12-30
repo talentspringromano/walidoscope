@@ -4,33 +4,33 @@
       "name": "Walid Karimi",
       "userId": 1093878,
       "outboundCalls": 15,
-      "inboundCalls": 5,
-      "answeredCalls": 20,
+      "inboundCalls": 6,
+      "answeredCalls": 21,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 2541,
-      "avgDurationSec": 127,
+      "totalDurationSec": 2655,
+      "avgDurationSec": 126,
       "longestCallSec": 916,
       "reachabilityPct": 100,
-      "callsPerDay": 10,
-      "totalCalls": 20,
+      "callsPerDay": 7,
+      "totalCalls": 21,
       "firstCallDate": "2026-11-02",
       "lastCallDate": "2026-11-04"
     },
     {
       "name": "Nele Pfau",
       "userId": 1862427,
-      "outboundCalls": 116,
+      "outboundCalls": 119,
       "inboundCalls": 6,
-      "answeredCalls": 105,
+      "answeredCalls": 107,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 28337,
+      "totalDurationSec": 28863,
       "avgDurationSec": 270,
       "longestCallSec": 1545,
       "reachabilityPct": 100,
-      "callsPerDay": 40.7,
-      "totalCalls": 122,
+      "callsPerDay": 41.7,
+      "totalCalls": 125,
       "firstCallDate": "2026-11-02",
       "lastCallDate": "2026-11-04"
     },
@@ -84,9 +84,9 @@
     },
     {
       "date": "2026-11-04",
-      "dials": 14,
-      "reached": 13,
-      "calltimeSec": 5559
+      "dials": 17,
+      "reached": 15,
+      "calltimeSec": 6085
     }
   ],
   "sellerDaily": [
@@ -141,13 +141,13 @@
     {
       "seller": "Nele Pfau",
       "date": "2026-11-04",
-      "dials": 12,
-      "reached": 11,
-      "calltimeSec": 5430,
-      "outboundCalls": 12,
+      "dials": 15,
+      "reached": 13,
+      "calltimeSec": 5956,
+      "outboundCalls": 15,
       "inboundCalls": 1,
-      "answeredCalls": 12,
-      "totalDurationSec": 6398,
+      "answeredCalls": 14,
+      "totalDurationSec": 6924,
       "longestCallSec": 1545
     },
     {
@@ -157,11 +157,11 @@
       "reached": 2,
       "calltimeSec": 129,
       "outboundCalls": 2,
-      "inboundCalls": 2,
-      "answeredCalls": 4,
-      "totalDurationSec": 467,
+      "inboundCalls": 3,
+      "answeredCalls": 5,
+      "totalDurationSec": 581,
       "longestCallSec": 235
     }
   ],
-  "fetchedAt": "2026-12-30T13:24:42.049Z"
+  "fetchedAt": "2026-12-30T20:59:29.473Z"
 }
