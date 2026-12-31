@@ -4,16 +4,16 @@
       "name": "Walid Karimi",
       "userId": 1093878,
       "outboundCalls": 15,
-      "inboundCalls": 5,
-      "answeredCalls": 20,
+      "inboundCalls": 6,
+      "answeredCalls": 21,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 2541,
-      "avgDurationSec": 127,
+      "totalDurationSec": 2655,
+      "avgDurationSec": 126,
       "longestCallSec": 916,
       "reachabilityPct": 100,
-      "callsPerDay": 10,
-      "totalCalls": 20,
+      "callsPerDay": 7,
+      "totalCalls": 21,
       "firstCallDate": "2026-11-02",
       "lastCallDate": "2026-11-04"
     },
@@ -157,11 +157,11 @@
       "reached": 2,
       "calltimeSec": 129,
       "outboundCalls": 2,
-      "inboundCalls": 2,
-      "answeredCalls": 4,
-      "totalDurationSec": 467,
+      "inboundCalls": 3,
+      "answeredCalls": 5,
+      "totalDurationSec": 581,
       "longestCallSec": 235
     }
   ],
-  "fetchedAt": "2026-12-31T09:59:10.955Z"
+  "fetchedAt": "2026-12-31T19:15:14.633Z"
 }
