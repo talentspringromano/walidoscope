@@ -20,17 +20,17 @@
     {
       "name": "Nele Pfau",
       "userId": 1862427,
-      "outboundCalls": 117,
+      "outboundCalls": 111,
       "inboundCalls": 4,
-      "answeredCalls": 102,
+      "answeredCalls": 98,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 32996,
-      "avgDurationSec": 323,
+      "totalDurationSec": 32629,
+      "avgDurationSec": 333,
       "longestCallSec": 1621,
       "reachabilityPct": 100,
-      "callsPerDay": 40.3,
-      "totalCalls": 121,
+      "callsPerDay": 38.3,
+      "totalCalls": 115,
       "firstCallDate": "2026-11-03",
       "lastCallDate": "2026-11-05"
     },
@@ -84,9 +84,9 @@
     },
     {
       "date": "2026-11-05",
-      "dials": 41,
-      "reached": 35,
-      "calltimeSec": 9335
+      "dials": 35,
+      "reached": 31,
+      "calltimeSec": 8968
     }
   ],
   "sellerDaily": [
@@ -141,13 +141,13 @@
     {
       "seller": "Nele Pfau",
       "date": "2026-11-05",
-      "dials": 32,
-      "reached": 26,
-      "calltimeSec": 8203,
-      "outboundCalls": 32,
+      "dials": 26,
+      "reached": 22,
+      "calltimeSec": 7836,
+      "outboundCalls": 26,
       "inboundCalls": 0,
-      "answeredCalls": 26,
-      "totalDurationSec": 8203,
+      "answeredCalls": 22,
+      "totalDurationSec": 7836,
       "longestCallSec": 1492
     },
     {
@@ -163,5 +163,5 @@
       "longestCallSec": 672
     }
   ],
-  "fetchedAt": "2027-01-01T19:15:12.770Z"
+  "fetchedAt": "2027-01-02T01:46:39.205Z"
 }
