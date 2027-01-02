@@ -3,34 +3,34 @@
     {
       "name": "Walid Karimi",
       "userId": 1093878,
-      "outboundCalls": 30,
+      "outboundCalls": 27,
       "inboundCalls": 7,
-      "answeredCalls": 37,
+      "answeredCalls": 34,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 5240,
-      "avgDurationSec": 142,
+      "totalDurationSec": 5157,
+      "avgDurationSec": 152,
       "longestCallSec": 916,
       "reachabilityPct": 100,
-      "callsPerDay": 12.3,
-      "totalCalls": 37,
+      "callsPerDay": 11.3,
+      "totalCalls": 34,
       "firstCallDate": "2026-11-03",
       "lastCallDate": "2026-11-05"
     },
     {
       "name": "Nele Pfau",
       "userId": 1862427,
-      "outboundCalls": 111,
-      "inboundCalls": 4,
-      "answeredCalls": 98,
+      "outboundCalls": 125,
+      "inboundCalls": 3,
+      "answeredCalls": 105,
       "missedCalls": 0,
       "voicemailCalls": 0,
-      "totalDurationSec": 32629,
-      "avgDurationSec": 333,
+      "totalDurationSec": 31725,
+      "avgDurationSec": 302,
       "longestCallSec": 1621,
       "reachabilityPct": 100,
-      "callsPerDay": 38.3,
-      "totalCalls": 115,
+      "callsPerDay": 42.7,
+      "totalCalls": 128,
       "firstCallDate": "2026-11-03",
       "lastCallDate": "2026-11-05"
     },
@@ -72,9 +72,9 @@
   "daily": [
     {
       "date": "2026-11-03",
-      "dials": 69,
-      "reached": 60,
-      "calltimeSec": 14060
+      "dials": 60,
+      "reached": 51,
+      "calltimeSec": 11568
     },
     {
       "date": "2026-11-04",
@@ -84,34 +84,34 @@
     },
     {
       "date": "2026-11-05",
-      "dials": 35,
-      "reached": 31,
-      "calltimeSec": 8968
+      "dials": 55,
+      "reached": 45,
+      "calltimeSec": 10630
     }
   ],
   "sellerDaily": [
     {
       "seller": "Nele Pfau",
       "date": "2026-11-03",
-      "dials": 57,
-      "reached": 48,
-      "calltimeSec": 12450,
-      "outboundCalls": 57,
-      "inboundCalls": 3,
-      "answeredCalls": 51,
-      "totalDurationSec": 14328,
-      "longestCallSec": 1296
+      "dials": 51,
+      "reached": 42,
+      "calltimeSec": 10041,
+      "outboundCalls": 51,
+      "inboundCalls": 2,
+      "answeredCalls": 44,
+      "totalDurationSec": 11762,
+      "longestCallSec": 1145
     },
     {
       "seller": "Walid Karimi",
       "date": "2026-11-03",
-      "dials": 12,
-      "reached": 12,
-      "calltimeSec": 1610,
-      "outboundCalls": 12,
+      "dials": 9,
+      "reached": 9,
+      "calltimeSec": 1527,
+      "outboundCalls": 9,
       "inboundCalls": 2,
-      "answeredCalls": 14,
-      "totalDurationSec": 1777,
+      "answeredCalls": 11,
+      "totalDurationSec": 1694,
       "longestCallSec": 916
     },
     {
@@ -141,13 +141,13 @@
     {
       "seller": "Nele Pfau",
       "date": "2026-11-05",
-      "dials": 26,
-      "reached": 22,
-      "calltimeSec": 7836,
-      "outboundCalls": 26,
+      "dials": 46,
+      "reached": 36,
+      "calltimeSec": 9498,
+      "outboundCalls": 46,
       "inboundCalls": 0,
-      "answeredCalls": 22,
-      "totalDurationSec": 7836,
+      "answeredCalls": 36,
+      "totalDurationSec": 9498,
       "longestCallSec": 1492
     },
     {
@@ -163,5 +163,5 @@
       "longestCallSec": 672
     }
   ],
-  "fetchedAt": "2027-01-02T01:46:39.205Z"
+  "fetchedAt": "2027-01-02T09:45:50.244Z"
 }
